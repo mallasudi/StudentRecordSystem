@@ -16,3 +16,5 @@ namespace StudentRecordSystem.Models
         public List<ModuleInstructor> ModuleInstructors { get; set; }
     }
 }
+
+// basic module class with properties and relationships to course and instructors.
